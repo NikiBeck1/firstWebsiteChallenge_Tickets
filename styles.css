@@ -1,0 +1,131 @@
+body {
+  min-height: 100vh;
+  margin: 0;
+  font-family: 'Fira Mono', 'Consolas', monospace;
+  background: linear-gradient(135deg, #1a0033 0%, #2d0b4e 60%, #ff6a8d 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+}
+
+h1  {
+    font-size: 3rem;
+    margin-bottom: 8px;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+    text-align: center;
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin-bottom: 24px;
+    text-shadow: 1px 1px 6px rgba(0,0,0,0.5);
+    text-align: center;
+}
+
+h1, h2, .header {
+  text-align: center;
+  padding: 1rem;
+}
+
+.form-group {
+  background: rgba(20, 10, 40, 0.7);
+  border: 2px dashed #a18aff;
+  border-radius: 16px;
+  padding: 32px 24px;
+  max-width: 480px;
+  width: 100%;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 3rem;
+}
+
+.file-label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  padding: 24px;
+  border: 2px dashed #a18aff;
+  border-radius: 12px;
+  background: rgba(30, 20, 60, 0.6);
+}
+
+.upload-icon {
+  margin-bottom: 8px;
+  transition: transform 0.2s;
+}
+
+.file-label:hover .upload-icon {
+  transform: scale(1.1);
+}
+
+.input-item {
+  width: 100%;
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.input-item label {
+  color: #fff;
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+  letter-spacing: 1px;
+}
+
+.input-item input[type="text"],
+.input-item input[type="email"] {
+  width: 90%;
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 2px solid #a18aff;
+  background: rgba(30, 20, 60, 0.8);
+  color: #fff;
+  font-size: 1rem;
+  margin-bottom: 4px;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.input-item input[type="text"]:focus,
+.input-item input[type="email"]:focus {
+  border-color: #ff6a8d;
+}
+
+.input-item input[type="file"] {
+  width: 90%;
+  padding: 24px 0;
+  border: 2px dashed #a18aff;
+  border-radius: 12px;
+  background: rgba(30, 20, 60, 0.6);
+  color: #fff;
+  font-size: 1rem;
+  text-align: center;
+  cursor: pointer;
+}
+
+button {
+  width: 90%;
+  padding: 16px 0;
+  background: #ff6a8d;
+  color: #2d0b4e;
+  font-size: 1.2rem;
+  font-family: inherit;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-top: 12px;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #ff8bb0;
+}

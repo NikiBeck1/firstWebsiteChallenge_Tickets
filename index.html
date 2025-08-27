@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ticket Website Challenge</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <section class="header">
+        <h1>Get Your Tickets Today!</h1>
+        <h3>This is a simple webpage to practice HTML and CSS.</h3>
+    </section>
+
+    <form class="form-group" action="">
+        <div class="input-item">
+            <label for="fileUpload" class="file-label">
+            <!-- Inline SVG icon -->
+            <svg class="upload-icon" width="48" height="48" viewBox="0 0 24 24" fill="none">
+            <path d="M12 16V4M12 4L8 8M12 4L16 8" stroke="#a18aff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="4" y="16" width="16" height="4" rx="2" fill="#a18aff" opacity="0.2"/>
+            </svg>
+            <span>Drag and drop or click to upload</span>
+            </label>
+            <input type="file" id="fileUpload" name="fileUpload" style="display: none;">
+        </div>
+        <br><br>
+        <div class="input-item">
+            <label for="name">Full Name:</label>
+            <input type="text" id="fullname" name="full name" required>
+        </div>
+        <br><br>
+        <div class="input-item">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+        <br><br>
+        <div class="input-item">
+            <label for="email">Github:</label>
+            <input type="text" id="github" name="github" required>
+        </div>
+        <br><br>
+        <button>Generate my ticket</button>
+    </form>
+</body>
+</html>
